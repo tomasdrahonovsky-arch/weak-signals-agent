@@ -7,6 +7,7 @@ title: Slabé signály — archiv
 
 | Vydání | Datum |
 |--------|-------|
+| [Týden 47/2026](signals-2026-47.html) | 2026-W47 |
 | [Týden 46/2026](signals-2026-46.html) | 2026-W46 |
 | [Týden 45/2026](signals-2026-45.html) | 2026-W45 |
 | [Týden 44/2026](signals-2026-44.html) | 2026-W44 |
